@@ -3,7 +3,7 @@
 
 package:
   name: r-ggtern
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 312e130641dbcf3d4b7b0582356de454cfbe21692a766b9479039ef439deb9e7
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
